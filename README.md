@@ -7,10 +7,7 @@
 <p><img align="right" src="https://github-readme-stats.vercel.app/api/top-langs?username=ryu666zaki&show_icons=true&theme=dark&locale=en&layout=compact" alt="ryu666zaki" /></p>
 
 
-
-- 🍩**Donate**: `0x27512edc51cAd8a5277090183858677915CC95c4`
 - ❓ Need a software for your needs? Write me back 🔽
-- 📩 TG: @lies_irae
 
 
 
